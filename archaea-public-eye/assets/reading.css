@@ -69,3 +69,7 @@ html.reading-document{scroll-behavior:auto}
 .event-sources li{padding:9px 0;overflow-wrap:anywhere}
 .timeline-citation{color:var(--text)}.original-source{white-space:nowrap}
 @media(max-width:720px){.opening-pair,.timeline-entry{grid-template-columns:minmax(0,1fr);gap:9px}.opening-pair .poster-panel+.poster-panel{border-top:1px solid var(--line-soft);padding-top:16px}}
+
+/* Use the locally installed Chinese face; language-tagged Korean and Japanese retain their own font. */
+.reading-document :lang(zh){font-family:"Microsoft YaHei","微软雅黑","PingFang SC","Noto Sans CJK SC",sans-serif}
+.poster-panel>h4{margin-top:1.25rem;font-size:.9rem}
