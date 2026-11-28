@@ -35,6 +35,7 @@ section[id], main[id] { scroll-margin-top: 24px; }
 .masthead { border-bottom: 1px solid var(--line); background: var(--surface); }
 .masthead .shell { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 70px; padding-block: 12px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-size: .94rem; font-weight: 700; white-space: nowrap; }
+.brand [lang|="zh"] { font-family: "Microsoft YaHei", "微软雅黑", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
 .brand img { width: 40px; height: 40px; object-fit: contain; flex-shrink: 0; }
 .masthead nav { display: flex; flex-wrap: wrap; gap: 6px 20px; justify-content: flex-end; font-size: .77rem; }
 .masthead nav a { min-height: 30px; display: inline-flex; align-items: center; text-decoration: none; }

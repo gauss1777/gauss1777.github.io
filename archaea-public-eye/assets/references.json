@@ -46,7 +46,7 @@
   },
   {
     "id": 3,
-    "title": "Woese’s essay and reading about archaea in East Asia",
+    "title": "Woese’s essay, its translations and reading about archaea in East Asia",
     "items": [
       {
         "citation": "Woese, Carl R. (June 1981). Archaebacteria. Scientific American 244(6):98–122. DOI: 10.1038/scientificamerican0681-98.",
@@ -95,6 +95,26 @@
         "citation": "National Taiwan University Science Education Center and Science Monthly. 2016 年第 47 卷第 3 期 – 總號第 555 期.",
         "url": "https://smcase.ntu.edu.tw/SMCASE/?p=5796",
         "note": "The issue contents list the article and author on p. 220."
+      },
+      {
+        "citation": "Woese, Carl R. (August 1981). Archibacterias. Investigación y Ciencia, no. 59, pp. 48–61. Barcelona.",
+        "url": "https://tesiunamdocumentos.dgb.unam.mx/ptd2014/anteriores/microformas/0213687/0213687.pdf",
+        "note": "The bibliography of a thesis in the Universidad Nacional Autónoma de México repository identifies the Spanish edition, city, issue and page range."
+      },
+      {
+        "citation": "Boletín Micológico de FAMCAL, no. 5, p. 35. Bibliography entry for Woese’s 1981 article “Archibacterias”.",
+        "url": "https://micocyl.es/sites/default/files/editor/bolmiccyl05.pdf",
+        "note": "An independent Spanish bibliography records the article in issue 59 of Investigación y Ciencia, pp. 48–61."
+      },
+      {
+        "citation": "Woese, Carl R. (August 1981). Archaebakterien – Zeugen aus der Urzeit des Lebens. Spektrum der Wissenschaft, 8/81.",
+        "url": "https://www.spektrum.de/magazin/stammbaum-des-lebens/826327",
+        "note": "In “Stammbaum des Lebens” (1 April 2000), W. Ford Doolittle cites this German article. The link opens that later account on the publisher’s site."
+      },
+      {
+        "citation": "Uruguay, A.N.E.P., Consejo de Educación Técnico Profesional (Plan 2004). Ciencias de la Naturaleza. Educación Media Tecnológica en Turismo, primer año. Bibliografía para Docentes, printed p. 9 (PDF p. 10).",
+        "url": "https://planeamientoeducativo.utu.edu.uy/sites/planeamiento.utu.edu.uy/files/2017-08/Ciencias_Naturaleza.pdf#page=10",
+        "note": "The bibliography for teachers lists Carl R. Woese, “Archibacterias”, Investigación y Ciencia, no. 59, August 1981."
       }
     ]
   },
