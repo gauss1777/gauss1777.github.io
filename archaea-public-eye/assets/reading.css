@@ -36,3 +36,12 @@ html.reading-document{scroll-behavior:auto}
 .illustration-note{margin-top:30px;padding-top:18px;border-top:1px solid var(--line)}.illustration-note summary{font-size:.85rem;line-height:1.7}.illustration-note p{font-size:.78rem;line-height:1.8;margin-top:14px}
 @media(max-width:720px){.story-pair{grid-template-columns:minmax(0,1fr);gap:20px}.story-pair .archive-figure{width:100%}.reactor-photo{max-width:340px;margin-inline:auto!important}.manual-cover{max-width:280px;margin-inline:auto!important}.time-micrographs{max-width:280px;margin-inline:auto!important}.aph-banner{max-width:480px;margin-inline:auto!important}.story-copy h3{font-size:1rem}}
 @media print{.story-pair{break-inside:avoid}.reactor-photo img,.manual-cover img{max-height:250px;width:auto}.illustration-note{break-inside:avoid}}
+.poster-story .year{margin-bottom:8px}
+.poster-story>h2 .refnum{font-size:.83em;text-decoration:none}
+.poster-story .source-link,.reference-group .source-link{font-size:.73rem;margin:16px 0 2px}
+.poster-story>.news-item{max-width:720px}
+.poster-story>figure{max-width:760px;margin-inline:auto}
+.poster-story>figure img{max-height:480px;object-fit:contain}
+.poster-story .book-row img{height:auto}
+.poster-story>.book-cover-2023{max-width:300px;margin-inline:0}
+.poster-story>.book-cover-2023 img{width:180px;height:auto;margin-inline:0}

@@ -1,21 +1,17 @@
 [
   {
     "id": 1,
-    "title": "Recognising and naming Archaea",
+    "title": "Ribosomal RNA and three primary kingdoms",
     "items": [
       {
         "citation": "Woese, Carl R.; Fox, George E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. Proceedings of the National Academy of Sciences 74(11):5088–5090. DOI: 10.1073/pnas.74.11.5088.",
         "url": "https://doi.org/10.1073/pnas.74.11.5088"
-      },
-      {
-        "citation": "Woese, Carl R.; Kandler, Otto; Wheelis, Mark L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. Proceedings of the National Academy of Sciences 87(12):4576–4579. DOI: 10.1073/pnas.87.12.4576.",
-        "url": "https://doi.org/10.1073/pnas.87.12.4576"
       }
     ]
   },
   {
     "id": 2,
-    "title": "The New York Times, 3 November 1977",
+    "title": "The New York Times portrait and front page",
     "items": [
       {
         "citation": "Lyons, Richard D. (3 November 1977). Scientists Discover a Form of Life That Predates Higher Organisms. The New York Times, pp. A1, A20.",
@@ -27,20 +23,55 @@
         "note": "The original report and continuation appear on PDF pages 49–50. Carl Woese’s office photograph is credited to Phil Greer."
       },
       {
-        "citation": "Fry, Michael (26 March 2024). The discovery of archaea: from observed anomaly to consequential restructuring of the phylogenetic tree. History and Philosophy of the Life Sciences 46:16. DOI: 10.1007/s40656-024-00616-8.",
-        "url": "https://doi.org/10.1007/s40656-024-00616-8",
-        "note": "Figure 2 reproduces the 1977 New York Times photograph and headline."
+        "citation": "Woese, Carl R. (2004). The archaeal concept and the world it lives in: a retrospective. Photosynthesis Research 80:361–372, p. 366.",
+        "url": "https://www.life.illinois.edu/govindjee/Part3/30_Carl_Woese.pdf#page=6",
+        "note": "Woese recalls the response of three US newsweeklies to the announcement in 1977."
       },
       {
         "citation": "Spurlock Museum of World Cultures, University of Illinois Urbana-Champaign. Uncovering Life’s Third Domain: The Discovery of Archaea. Exhibition, 1 November 2007–27 January 2008.",
         "url": "https://www.spurlock.illinois.edu/exhibits/profiles/archaea.html",
         "note": "The museum’s page includes a gallery photograph of the exhibition presented alongside the 30th-anniversary symposium."
+      },
+      {
+        "citation": "Gutell, Robin R. (April 2013). You tell Carl that some of my best friends are Eukaryotes: Carl R. Woese (1928–2012). RNA 19(4):vii–xi. PMID: 30157602.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3677269/",
+        "note": "Gutell recalls Harry Noller displaying the 1977 New York Times story on his laboratory door."
+      },
+      {
+        "citation": "Fry, Michael (26 March 2024). The discovery of archaea: from observed anomaly to consequential restructuring of the phylogenetic tree. History and Philosophy of the Life Sciences 46:16. DOI: 10.1007/s40656-024-00616-8.",
+        "url": "https://doi.org/10.1007/s40656-024-00616-8",
+        "note": "Figure 2 reproduces the 1977 New York Times photograph and headline."
       }
     ]
   },
   {
     "id": 3,
-    "title": "Science News, 12 November 1977",
+    "title": "NASA publishes its announcement",
+    "items": [
+      {
+        "citation": "NASA; news contact Nicholas Panagakos (3 November 1977). Research uncovers “new” life form. NASA News Release 77-229. Mailed 28 October 1977.",
+        "url": "https://ntrs.nasa.gov/citations/19770084850"
+      },
+      {
+        "citation": "NASA (1977). Research uncovers “new” life form: original news release PDF, 77-229.",
+        "url": "https://ntrs.nasa.gov/api/citations/19770084850/downloads/19770084850.pdf"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "A Reuter dispatch reaches Singapore",
+    "items": [
+      {
+        "citation": "Reuter (4 November 1977). Found: Missing link. The Straits Times, p. 4. NewspaperSG, National Library Board Singapore.",
+        "url": "https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19771104-1.2.19.5",
+        "note": "The original byline is “Reuter”."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Science News follows the molecular evidence",
     "items": [
       {
         "citation": "Science News (12 November 1977). Methanogens: A Third Branch of Life. Science News 112(20):310–311. DOI: 10.2307/3962176.",
@@ -54,8 +85,8 @@
     ]
   },
   {
-    "id": 4,
-    "title": "TIME, 14 November 1977",
+    "id": 6,
+    "title": "TIME pictures methane-producing organisms",
     "items": [
       {
         "citation": "TIME (14 November 1977). Science: The Dawn of Life.",
@@ -74,32 +105,36 @@
     ]
   },
   {
-    "id": 5,
-    "title": "NASA and a Singapore newspaper, November 1977",
+    "id": 7,
+    "title": "George Fox on NPR",
     "items": [
       {
-        "citation": "NASA; news contact Nicholas Panagakos (3 November 1977). Research uncovers “new” life form. NASA News Release 77-229. Mailed 28 October 1977.",
-        "url": "https://ntrs.nasa.gov/citations/19770084850"
-      },
-      {
-        "citation": "NASA (1977). Research uncovers “new” life form: original news release PDF, 77-229.",
-        "url": "https://ntrs.nasa.gov/api/citations/19770084850/downloads/19770084850.pdf"
-      },
-      {
-        "citation": "Reuter (4 November 1977). Found: Missing link. The Straits Times, p. 4. NewspaperSG, National Library Board Singapore.",
-        "url": "https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19771104-1.2.19.5",
-        "note": "The original byline is “Reuter”."
+        "citation": "Science Friday (17 August 2018). How A Humble Microbe Shook The Evolutionary Tree. Ira Flatow with David Quammen; includes archival audio of Flatow interviewing George Fox for NPR’s All Things Considered in November 1977.",
+        "url": "https://www.sciencefriday.com/segments/how-a-humble-microbe-shook-the-evolutionary-tree/"
       }
     ]
   },
   {
-    "id": 6,
-    "title": "Scientists’ recollections of reading about archaea",
+    "id": 8,
+    "title": "Woese writes for Scientific American",
     "items": [
       {
-        "citation": "Gutell, Robin R. (April 2013). You tell Carl that some of my best friends are Eukaryotes: Carl R. Woese (1928–2012). RNA 19(4):vii–xi. PMID: 30157602.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3677269/",
-        "note": "Gutell recalls Harry Noller displaying the 1977 New York Times story on his laboratory door."
+        "citation": "Woese, Carl R. (June 1981). Archaebacteria. Scientific American 244(6):98–122. DOI: 10.1038/scientificamerican0681-98.",
+        "url": "https://doi.org/10.1038/scientificamerican0681-98"
+      },
+      {
+        "citation": "Scientific American (1 June 1981). Archaebacteria, by Carl R. Woese: original article record.",
+        "url": "https://www.scientificamerican.com/article/archaebacteria/"
+      },
+      {
+        "citation": "Scientific American (June 1981). Original issue containing Carl R. Woese’s “Archaebacteria”, pp. 98–122. Archived issue scan.",
+        "url": "https://www.wkbpic.com/wkbx/SA/1981/1981-06-01.pdf",
+        "note": "The original title detail is on printed page 98 (PDF page 100)."
+      },
+      {
+        "citation": "Woese, Carl R. (1981; republished 31 December 2012). Archaebacteria. Scientific American. The original article appeared in June 1981.",
+        "url": "https://www.scientificamerican.com/article/archaebacteria-the-third/",
+        "note": "Woese distinguishes the evidence for a separate lineage from conjecture about whether it was the oldest."
       },
       {
         "citation": "Forterre, Patrick (2022). Carl Woese: Still ahead of our time. mLife 1(4):359–367. DOI: 10.1002/mlf2.12049.",
@@ -113,8 +148,40 @@
     ]
   },
   {
-    "id": 7,
-    "title": "The everyday ocean and Seattle Aquarium",
+    "id": 9,
+    "title": "Archaea in a Chinese science magazine",
+    "items": [
+      {
+        "citation": "科学画报 [Science Pictorial] (October 1985). Contents page, including the entry “发现古细菌类固氮菌”. Photographs of the original issue, Hua Shu Zhai listing on Kongfz.",
+        "url": "https://book.kongfz.com/1648/10686770909/",
+        "note": "The photographs show the front cover and the contents entry. The full page of the archaea article remains to be located."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "A Japanese primer",
+    "items": [
+      {
+        "citation": "古賀洋介 [Koga, Yosuke] (19 December 1988). 古細菌 [Archaebacteria]. UPバイオロジー 73. Tokyo: University of Tokyo Press. ISBN 978-4-13-063123-5.",
+        "url": "https://www.utp.or.jp/book/b302326.html",
+        "note": "Publisher’s record and original cover image."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Naming the three domains",
+    "items": [
+      {
+        "citation": "Woese, Carl R.; Kandler, Otto; Wheelis, Mark L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. Proceedings of the National Academy of Sciences 87(12):4576–4579. DOI: 10.1073/pnas.87.12.4576.",
+        "url": "https://doi.org/10.1073/pnas.87.12.4576"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Archaea in seawater",
     "items": [
       {
         "citation": "Fuhrman, J. A.; McCallum, K.; Davis, A. A. (1992). Novel major archaebacterial group from marine plankton. Nature 356:148–149. DOI: 10.1038/356148a0.",
@@ -123,36 +190,32 @@
       {
         "citation": "DeLong, Edward F. (1992). Archaea in coastal marine environments. Proceedings of the National Academy of Sciences 89(12):5685–5689. DOI: 10.1073/pnas.89.12.5685.",
         "url": "https://doi.org/10.1073/pnas.89.12.5685"
-      },
-      {
-        "citation": "Karner, M. B.; DeLong, E. F.; Karl, D. M. (2001). Archaeal dominance in the mesopelagic zone of the Pacific Ocean. Nature 409:507–510. DOI: 10.1038/35054051.",
-        "url": "https://doi.org/10.1038/35054051"
-      },
-      {
-        "citation": "Martin Könneke; Anne E. Bernhard; José R. de la Torre; Christopher B. Walker; John B. Waterbury; David A. Stahl (2005). Isolation of an autotrophic ammonia-oxidizing marine archaeon. Nature 437:543–546. DOI: 10.1038/nature03911.",
-        "url": "https://doi.org/10.1038/nature03911"
-      },
-      {
-        "citation": "Fisher, Brooke (3 January 2019). David Stahl’s discovery honored by Seattle Aquarium. University of Washington, Civil & Environmental Engineering.",
-        "url": "https://www.ce.washington.edu/news/article/2019-04-01/david-stahls-discovery-honored-seattle-aquarium",
-        "note": "Describes the December 2018 plaque ceremony and provides the aquarium photographs."
-      },
-      {
-        "citation": "University of Washington, Civil & Environmental Engineering (17 June 2019). Professor David Stahl retires.",
-        "url": "https://www.ce.washington.edu/news/article/2019-06-17/professor-david-stahl-retires",
-        "note": "The retrospective dates the aquarium commemoration to December 2018."
       }
     ]
   },
   {
-    "id": 8,
-    "title": "The first archaeal genome and international reporting",
+    "id": 13,
+    "title": "Woese on the limits of cultures",
+    "items": [
+      {
+        "citation": "Zimmer, Carl (1 February 1995). Triumph of the Archaea. Discover. Author’s archive of the magazine feature.",
+        "url": "https://carlzimmer.com/triumph-of-the-archaea/"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "A genome in the international press",
     "items": [
       {
         "citation": "Carol J. Bult; Owen White; Gary J. Olsen; et al. (23 August 1996). Complete genome sequence of the methanogenic archaeon, Methanococcus jannaschii. Science 273(5278):1058–1073. DOI: 10.1126/science.273.5278.1058.",
         "url": "https://doi.org/10.1126/science.273.5278.1058",
         "authors": "Carol J. Bult; Owen White; Gary J. Olsen; Lixin Zhou; Robert D. Fleischmann; Granger G. Sutton; Judith A. Blake; Lisa M. FitzGerald; Rebecca A. Clayton; Jeannine D. Gocayne; Anthony R. Kerlavage; Brian A. Dougherty; Jean-Francois Tomb; Mark D. Adams; Claudia I. Reich; Ross Overbeek; Ewen F. Kirkness; Keith G. Weinstock; Joseph M. Merrick; Anna Glodek; John L. Scott; Neil S. M. Geoghagen; Janice F. Weidman; Joyce L. Fuhrmann; Dave Nguyen; Teresa R. Utterback; Jenny M. Kelley; Jeremy D. Peterson; Paul W. Sadow; Michael C. Hanna; Matthew D. Cotton; Kevin M. Roberts; Margaret A. Hurst; Brian P. Kaine; Mark Borodovsky; Hans-Peter Klenk; Claire M. Fraser; Hamilton O. Smith; Carl R. Woese; J. Craig Venter",
         "note": "Figure 1 on p. 1067 presents the chromosome map."
+      },
+      {
+        "citation": "Wade, Nicholas (23 August 1996). Deep Sea Yields a Clue to Life’s Origin. The New York Times.",
+        "url": "https://www.nytimes.com/1996/08/23/us/deep-sea-yields-a-clue-to-life-s-origin.html"
       },
       {
         "citation": "Vincent, Catherine (25 August 1996). Au fond des océans, les archéobactéries sont la troisième forme de la vie. Le Monde.",
@@ -166,16 +229,54 @@
       {
         "citation": "El País / The New York Times (25 August 1996). Genes de un microbio submarino confirman el tercer reino de la vida. El País.",
         "url": "https://elpais.com/diario/1996/08/25/sociedad/840924004_850215.html"
-      },
-      {
-        "citation": "Wade, Nicholas (23 August 1996). Deep Sea Yields a Clue to Life’s Origin. The New York Times.",
-        "url": "https://www.nytimes.com/1996/08/23/us/deep-sea-yields-a-clue-to-life-s-origin.html"
       }
     ]
   },
   {
-    "id": 9,
-    "title": "Loki, Asgard, cultivation and visible cells",
+    "id": 15,
+    "title": "Counting ocean cells and growing one in culture",
+    "items": [
+      {
+        "citation": "Karner, M. B.; DeLong, E. F.; Karl, D. M. (2001). Archaeal dominance in the mesopelagic zone of the Pacific Ocean. Nature 409:507–510. DOI: 10.1038/35054051.",
+        "url": "https://doi.org/10.1038/35054051"
+      },
+      {
+        "citation": "Martin Könneke; Anne E. Bernhard; José R. de la Torre; Christopher B. Walker; John B. Waterbury; David A. Stahl (2005). Isolation of an autotrophic ammonia-oxidizing marine archaeon. Nature 437:543–546. DOI: 10.1038/nature03911.",
+        "url": "https://doi.org/10.1038/nature03911"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "A handbook for haloarchaeal genetics",
+    "items": [
+      {
+        "citation": "Dyall-Smith, Mike, compiler and editor (March 2009). The Halohandbook: Protocols for haloarchaeal genetics. Version 7.2, pp. 1–2. Hosted by ARCHAEA.bio.",
+        "url": "https://www.archaea.bio/sites/site_sab1_001/files/2024-04/halohandbook_2009_v7.3mds.pdf",
+        "note": "The cover prints Version 7.2; the hosted filename contains v7.3. The title page and contributor page identify the edition used here."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Methane and a mass extinction hypothesis",
+    "items": [
+      {
+        "citation": "Daniel H. Rothman; Gregory P. Fournier; Katherine L. French; et al. (2014). Methanogenic burst in the end-Permian carbon cycle. Proceedings of the National Academy of Sciences 111(15):5462–5467. DOI: 10.1073/pnas.1318106111.",
+        "url": "https://doi.org/10.1073/pnas.1318106111",
+        "note": "Published online 31 March 2014; issue dated 15 April 2014.",
+        "authors": "Daniel H. Rothman; Gregory P. Fournier; Katherine L. French; Eric J. Alm; Edward A. Boyle; Changqun Cao; Roger E. Summons"
+      },
+      {
+        "citation": "Chandler, David L. (31 March 2014). Ancient whodunit may be solved: The microbes did it! MIT News.",
+        "url": "https://news.mit.edu/2014/ancient-whodunit-may-be-solved-microbes-did-it",
+        "note": "Public reporting of the proposed methanogen contribution to end-Permian environmental change."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Loki and Asgard genomes",
     "items": [
       {
         "citation": "Spang, Anja; Saw, Jimmy H.; Jørgensen, Steffen L.; et al. (2015). Complex archaea that bridge the gap between prokaryotes and eukaryotes. Nature 521:173–179. DOI: 10.1038/nature14447.",
@@ -183,11 +284,80 @@
         "authors": "Spang, Anja; Saw, Jimmy H.; Jørgensen, Steffen L.; Zaremba-Niedzwiedzka, Katarzyna; Martijn, Joran; Lind, Anders E.; van Eijk, Roel; Schleper, Christa; Guy, Lionel; Ettema, Thijs J. G"
       },
       {
+        "citation": "R.B. Pedersen / Centre for Geobiology, University of Bergen. Loki’s Castle. Uppsala University press photograph, 6 May 2015.",
+        "url": "https://www.mynewsdesk.com/uu/images/loki-s-castle-421351",
+        "note": "The vent field lies near the sampled sediments. The archive lists Creative Commons Attribution, no derivatives. The photograph is displayed at reduced size with its full frame."
+      },
+      {
         "citation": "Katarzyna Zaremba-Niedzwiedzka; Eva F. Caceres; Jimmy H. Saw; et al. (2017). Asgard archaea illuminate the origin of eukaryotic cellular complexity. Nature 541:353–358. DOI: 10.1038/nature21031.",
         "url": "https://doi.org/10.1038/nature21031",
         "note": "Published online 11 January 2017.",
         "authors": "Katarzyna Zaremba-Niedzwiedzka; Eva F. Caceres; Jimmy H. Saw; Disa Bäckström; Lina Juzokaite; Emmelien Vancaester; Kiley W. Seitz; Karthik Anantharaman; Piotr Starnawski; Kasper U. Kjeldsen; Matthew B. Stott; Takuro Nunoura; Jillian F. Banfield; Andreas Schramm; Brett J. Baker; Anja Spang; Thijs J. G. Ettema"
       },
+      {
+        "citation": "Eme, Laura; Tamarit, Daniel; Caceres, Eva F.; et al. (2023). Inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes. Nature 618:992–999. DOI: 10.1038/s41586-023-06186-2.",
+        "url": "https://doi.org/10.1038/s41586-023-06186-2",
+        "note": "Read with the 2026 Author Correction below."
+      },
+      {
+        "citation": "Eme, Laura; Tamarit, Daniel; Caceres, Eva F.; et al. (11 February 2026). Author Correction: Inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes. Nature 651:E1. DOI: 10.1038/s41586-026-10115-4.",
+        "url": "https://doi.org/10.1038/s41586-026-10115-4",
+        "note": "The corrected analyses use 54 non-redundant markers; support for the nearest branch depends on the analytical treatment."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Swiss public radio covers an energy pilot",
+    "items": [
+      {
+        "citation": "Schweizer Radio und Fernsehen (SRF) (27 February 2017). Pilotprojekt in Zuchwil – Kleine Lebewesen helfen bei der Energiewende.",
+        "url": "https://www.srf.ch/news/pilotprojekt-in-zuchwil-kleine-lebewesen-helfen-bei-der-energiewende",
+        "note": "Reports a planned biological energy-storage pilot."
+      },
+      {
+        "citation": "STORE&GO (2020). D3.7: Dissemination activities around demonstration plant in Solothurn. Section 3.3.2 and Figure 3-3, p. 11.",
+        "url": "https://www.storeandgo.info/fileadmin/downloads/deliverables_2020/20200713-STOREandGO_D3.7_SVGW_Dissemination_acitivities_around_demo_plant_in_Solothurn.pdf#page=11",
+        "note": "Documents the start of construction in Zuchwil on 4 May 2017. Groundbreaking photographs credited to Regio Energie Solothurn."
+      },
+      {
+        "citation": "Xiangyux. RT8-4.jpg: author’s description and image record. Wikimedia Commons.",
+        "url": "https://commons.wikimedia.org/wiki/File:RT8-4.jpg",
+        "note": "Identifies the image linked by the 2017 SRF article as Sulfolobus infected by STSV1; it is not used here to illustrate methanogenesis."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "A plaque for Seattle Aquarium visitors",
+    "items": [
+      {
+        "citation": "Fisher, Brooke (3 January 2019). David Stahl’s discovery honored by Seattle Aquarium. University of Washington, Civil & Environmental Engineering.",
+        "url": "https://www.ce.washington.edu/news/article/2019-04-01/david-stahls-discovery-honored-seattle-aquarium",
+        "note": "Describes the December 2018 plaque ceremony and provides the aquarium photographs."
+      },
+      {
+        "citation": "University of Washington, Civil & Environmental Engineering (17 June 2019). Professor David Stahl retires.",
+        "url": "https://www.ce.washington.edu/news/article/2019-06-17/professor-david-stahl-retires",
+        "note": "The retrospective dates the aquarium commemoration to December 2018."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "AI Archaea begins on WeChat",
+    "items": [
+      {
+        "citation": "Yangkai Zhou. Author’s account of AI Archaea (AI古菌), founded in 2019.",
+        "url": "",
+        "note": "AI Archaea shares archaeal science with Chinese-speaking readers."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "An Asgard cell reaches a wider audience",
+    "items": [
       {
         "citation": "Hiroyuki Imachi; Masaru K. Nobu; Nozomi Nakahara; et al. (2020). Isolation of an archaeon at the prokaryote–eukaryote interface. Nature 577:519–525. DOI: 10.1038/s41586-019-1916-6.",
         "url": "https://doi.org/10.1038/s41586-019-1916-6",
@@ -200,101 +370,15 @@
         "note": "The institutional account describes twelve years of cultivation work."
       },
       {
-        "citation": "Rodrigues-Oliveira, Thiago; Wollweber, Florian; Ponce-Toledo, Rafael I.; et al. (2023). Actin cytoskeleton and complex cell architecture in an Asgard archaeon. Nature 613:332–339. DOI: 10.1038/s41586-022-05550-y.",
-        "url": "https://doi.org/10.1038/s41586-022-05550-y",
-        "note": "Published online 21 December 2022; issue dated 12 January 2023. Figure 4 includes microscopy and cryo-electron tomography segmentations.",
-        "authors": "Rodrigues-Oliveira, Thiago; Wollweber, Florian; Ponce-Toledo, Rafael I.; Xu, Jingwei; Rittmann, Simon K.-M. R.; Klingl, Andreas; Pilhofer, Martin; Schleper, Christa"
-      },
-      {
-        "citation": "University of Vienna / ETH Zürich (21 December 2022). Shedding light on the origin of complex life forms.",
-        "url": "https://vcm2015.univie.ac.at/en/media/recent-press-releases/detailansicht-en/artikel/shedding-light-on-the-origin-of-complex-life-forms/"
-      },
-      {
         "citation": "JAMSTEC (16 January 2020). 【話題の研究 謎解き解説】真核生物誕生の鍵を握る微生物「アーキア」の培養に成功. Interview with Hiroyuki Imachi and Masaru K. Nobu.",
         "url": "https://www.jamstec.go.jp/j/pr/topics/20200116095817/",
         "note": "Imachi recalls how rapidly the preprint spread on social media and the attention the cells’ appearance attracted."
-      },
-      {
-        "citation": "Eme, Laura; Tamarit, Daniel; Caceres, Eva F.; et al. (2023). Inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes. Nature 618:992–999. DOI: 10.1038/s41586-023-06186-2.",
-        "url": "https://doi.org/10.1038/s41586-023-06186-2",
-        "note": "Read with the 2026 Author Correction below."
-      },
-      {
-        "citation": "Eme, Laura; Tamarit, Daniel; Caceres, Eva F.; et al. (11 February 2026). Author Correction: Inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes. Nature 651:E1. DOI: 10.1038/s41586-026-10115-4.",
-        "url": "https://doi.org/10.1038/s41586-026-10115-4",
-        "note": "The corrected analyses use 54 non-redundant markers; support for the nearest branch depends on the analytical treatment."
-      },
-      {
-        "citation": "R.B. Pedersen / Centre for Geobiology, University of Bergen. Loki’s Castle. Uppsala University press photograph, 6 May 2015.",
-        "url": "https://www.mynewsdesk.com/uu/images/loki-s-castle-421351",
-        "note": "The vent field lies near the sampled sediments. The archive lists Creative Commons Attribution, no derivatives. The photograph is displayed at reduced size with its full frame."
       }
     ]
   },
   {
-    "id": 10,
-    "title": "Methane: an extinction hypothesis and a proposed energy pilot",
-    "items": [
-      {
-        "citation": "Daniel H. Rothman; Gregory P. Fournier; Katherine L. French; et al. (2014). Methanogenic burst in the end-Permian carbon cycle. Proceedings of the National Academy of Sciences 111(15):5462–5467. DOI: 10.1073/pnas.1318106111.",
-        "url": "https://doi.org/10.1073/pnas.1318106111",
-        "note": "Published online 31 March 2014; issue dated 15 April 2014.",
-        "authors": "Daniel H. Rothman; Gregory P. Fournier; Katherine L. French; Eric J. Alm; Edward A. Boyle; Changqun Cao; Roger E. Summons"
-      },
-      {
-        "citation": "Chandler, David L. (31 March 2014). Ancient whodunit may be solved: The microbes did it! MIT News.",
-        "url": "https://news.mit.edu/2014/ancient-whodunit-may-be-solved-microbes-did-it",
-        "note": "Public reporting of the proposed methanogen contribution to end-Permian environmental change."
-      },
-      {
-        "citation": "Schweizer Radio und Fernsehen (SRF) (27 February 2017). Pilotprojekt in Zuchwil – Kleine Lebewesen helfen bei der Energiewende.",
-        "url": "https://www.srf.ch/news/pilotprojekt-in-zuchwil-kleine-lebewesen-helfen-bei-der-energiewende",
-        "note": "Reports a planned biological energy-storage pilot."
-      },
-      {
-        "citation": "Xiangyux. RT8-4.jpg: author’s description and image record. Wikimedia Commons.",
-        "url": "https://commons.wikimedia.org/wiki/File:RT8-4.jpg",
-        "note": "Identifies the image linked by the 2017 SRF article as Sulfolobus infected by STSV1; it is not used here to illustrate methanogenesis."
-      },
-      {
-        "citation": "STORE&GO (2020). D3.7: Dissemination activities around demonstration plant in Solothurn. Section 3.3.2 and Figure 3-3, p. 11.",
-        "url": "https://www.storeandgo.info/fileadmin/downloads/deliverables_2020/20200713-STOREandGO_D3.7_SVGW_Dissemination_acitivities_around_demo_plant_in_Solothurn.pdf#page=11",
-        "note": "Documents the start of construction in Zuchwil on 4 May 2017. Groundbreaking photographs credited to Regio Energie Solothurn."
-      }
-    ]
-  },
-  {
-    "id": 11,
-    "title": "Magazines and books in English, Chinese and Japanese",
-    "items": [
-      {
-        "citation": "Woese, Carl R. (June 1981). Archaebacteria. Scientific American 244(6):98–122. DOI: 10.1038/scientificamerican0681-98.",
-        "url": "https://doi.org/10.1038/scientificamerican0681-98"
-      },
-      {
-        "citation": "Scientific American (1 June 1981). Archaebacteria, by Carl R. Woese: original article record.",
-        "url": "https://www.scientificamerican.com/article/archaebacteria/"
-      },
-      {
-        "citation": "科学画报 [Science Pictorial] (October 1985). Contents page, including the entry “发现古细菌类固氮菌”. Photographs of the original issue, Hua Shu Zhai listing on Kongfz.",
-        "url": "https://book.kongfz.com/1648/10686770909/",
-        "note": "The photographs show the front cover and the contents entry. The full page of the archaea article remains to be located."
-      },
-      {
-        "citation": "古賀洋介 [Koga, Yosuke] (19 December 1988). 古細菌 [Archaebacteria]. UPバイオロジー 73. Tokyo: University of Tokyo Press. ISBN 978-4-13-063123-5.",
-        "url": "https://www.utp.or.jp/book/b302326.html",
-        "note": "Publisher’s record and original cover image."
-      },
-      {
-        "citation": "Scientific American (June 1981). Original issue containing Carl R. Woese’s “Archaebacteria”, pp. 98–122. Archived issue scan.",
-        "url": "https://www.wkbpic.com/wkbx/SA/1981/1981-06-01.pdf",
-        "note": "The original title detail is on printed page 98 (PDF page 100)."
-      }
-    ]
-  },
-  {
-    "id": 12,
-    "title": "Yangkai Zhou’s report on Edward DeLong’s lecture",
+    "id": 23,
+    "title": "A lecture on marine archaea",
     "items": [
       {
         "citation": "周扬凯 [Zhou, Yangkai] (17 December 2020). 美国科学院院士DeLong南科大讲堂讲述海洋浮游古菌研究. Southern University of Science and Technology (SUSTech) News. Photographs: 何炜 [He Wei].",
@@ -304,44 +388,77 @@
     ]
   },
   {
-    "id": 13,
-    "title": "AI Archaea and student questions",
+    "id": 24,
+    "title": "Cell biology on WeChat",
     "items": [
-      {
-        "citation": "Yangkai Zhou. Author’s account of AI Archaea (AI古菌), founded in 2019.",
-        "url": "",
-        "note": "AI Archaea shares archaeal science with Chinese-speaking readers."
-      },
       {
         "citation": "AI古菌 [AI Archaea] (6 December 2022). Feature introducing “The cell biology of archaea”. WeChat.",
         "url": "https://mp.weixin.qq.com/s/rJSHW7X8ZucSUBLtePj4xg",
         "note": "An introduction to the Nature Microbiology review, DOI 10.1038/s41564-022-01215-8."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Seeing an Asgard cytoskeleton",
+    "items": [
+      {
+        "citation": "University of Vienna / ETH Zürich (21 December 2022). Shedding light on the origin of complex life forms.",
+        "url": "https://vcm2015.univie.ac.at/en/media/recent-press-releases/detailansicht-en/artikel/shedding-light-on-the-origin-of-complex-life-forms/"
       },
+      {
+        "citation": "Rodrigues-Oliveira, Thiago; Wollweber, Florian; Ponce-Toledo, Rafael I.; et al. (2023). Actin cytoskeleton and complex cell architecture in an Asgard archaeon. Nature 613:332–339. DOI: 10.1038/s41586-022-05550-y.",
+        "url": "https://doi.org/10.1038/s41586-022-05550-y",
+        "note": "Published online 21 December 2022; issue dated 12 January 2023. Figure 4 includes microscopy and cryo-electron tomography segmentations.",
+        "authors": "Rodrigues-Oliveira, Thiago; Wollweber, Florian; Ponce-Toledo, Rafael I.; Xu, Jingwei; Rittmann, Simon K.-M. R.; Klingl, Andreas; Pilhofer, Martin; Schleper, Christa"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "A Chinese book for general readers",
+    "items": [
       {
         "citation": "Zhang, Chuanlun; Guo, Jing; Cheng, Siyu; et al. (2023). 古菌——生命的奥秘. Science Press. ISBN 978-7-03-075915-3.",
         "url": "https://www.ecsponline.com/goods.php?id=222301",
         "note": "A Chinese-language introduction to archaea for general readers. First published in 2023. Cover, Science Press."
       },
       {
-        "citation": "AI古菌 [AI Archaea] (2024). Science-book feature and questions for readers. WeChat.",
-        "url": "https://mp.weixin.qq.com/s/RKFslNDplrtUE7Zf5OzmHw",
-        "note": "The editors offered twelve groups of questions and invited readers to send answers for a book giveaway."
-      },
-      {
-        "citation": "Archaethy (古小菌) project (2024). High-school students’ questions. WeChat.",
-        "url": "https://mp.weixin.qq.com/s/7WRzMXPn2eZrwlAQoBNCVA",
-        "note": "Student questions collected for Archaethy (古小菌)."
-      },
-      {
-        "citation": "AI古菌 [AI Archaea]. Chinese introduction to “Advancing archaeal research through FAIR resource and data sharing, and inclusive community building”. WeChat.",
-        "url": "https://mp.weixin.qq.com/s/BwR_k1g_zV1gzoLNY6Pd5g",
-        "note": "The author’s archive preserves the account line and body-text excerpt. The underlying Communications Biology paper appeared on 29 March 2025. The WeChat publication date is unverified."
+        "citation": "Science Press. 古菌——生命的奥秘. Publisher’s front-cover image, ISBN 978-7-03-075915-3.",
+        "url": "https://www.ecsponline.com/book_2019/2023/f300/9787030759153-001001-fcv_pm300.jpg"
       }
     ]
   },
   {
-    "id": 14,
-    "title": "The Ocean and Archaea shadow play in Shenzhen",
+    "id": 27,
+    "title": "ArchaeaCast opens its microphone",
+    "items": [
+      {
+        "citation": "ArchaeaCast (22 October 2024). Archaea: What even are they? Series trailer.",
+        "url": "https://rss.com/podcasts/archaeacast/1714835/"
+      },
+      {
+        "citation": "ArchaeaCast (30 October 2024). History of Archaea: Our nice ancient neighbors (\"Grandpa, is that you?\"). Season 1, episode 1.",
+        "url": "https://rss.com/podcasts/archaeacast/1728369/"
+      },
+      {
+        "citation": "Chatterjee, Priyanka; Hines, Connor; Phillips, Alex; Rados, Theopi. ArchaeaCast. Official programme directory.",
+        "url": "https://rss.com/podcasts/archaeacast/"
+      },
+      {
+        "citation": "ArchaeaCast. Official RSS feed, listing the presenters, episode dates, original cover image and copyright.",
+        "url": "https://media.rss.com/archaeacast/feed.xml"
+      },
+      {
+        "citation": "Ithurbide, Solenne; Buan, Nicole; Schulze, Stefan (2025). Advancing archaeal research through FAIR resource and data sharing, and inclusive community building. Communications Biology 8:519.",
+        "url": "https://doi.org/10.1038/s42003-025-07962-8",
+        "note": "The section on outreach and education describes the ArchaeaCast team as a subgroup of Archaea Power Hour."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "A school stages The Ocean and Archaea",
     "items": [
       {
         "citation": "SUSTech Department of Ocean Science and Engineering; correspondent 颜莎 [Yan Sha] (13 November 2024). 海洋负排放国际大科学计划论坛在南科大举行. SUSTech News.",
@@ -355,7 +472,42 @@
     ]
   },
   {
-    "id": 15,
+    "id": 29,
+    "title": "Two exchanges with readers",
+    "items": [
+      {
+        "citation": "AI古菌 [AI Archaea] (2024). Science-book feature and questions for readers. WeChat.",
+        "url": "https://mp.weixin.qq.com/s/RKFslNDplrtUE7Zf5OzmHw",
+        "note": "The editors offered twelve groups of questions and invited readers to send answers for a book giveaway."
+      },
+      {
+        "citation": "Archaethy (古小菌) project (2024). High-school students’ questions. WeChat.",
+        "url": "https://mp.weixin.qq.com/s/7WRzMXPn2eZrwlAQoBNCVA",
+        "note": "Student questions collected for Archaethy (古小菌)."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Sharing resources and explaining FAIR",
+    "items": [
+      {
+        "citation": "Ithurbide, Solenne; Buan, Nicole; Schulze, Stefan (29 March 2025). Advancing archaeal research through FAIR resource and data sharing, and inclusive community building. Communications Biology 8:519. DOI: 10.1038/s42003-025-07962-8.",
+        "url": "https://doi.org/10.1038/s42003-025-07962-8"
+      },
+      {
+        "citation": "Ithurbide, Solenne; Buan, Nicole; Schulze, Stefan (2025). Advancing archaeal research through FAIR resource and data sharing, and inclusive community building. Open full text.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11954925/"
+      },
+      {
+        "citation": "AI古菌 [AI Archaea]. Chinese introduction to “Advancing archaeal research through FAIR resource and data sharing, and inclusive community building”. WeChat.",
+        "url": "https://mp.weixin.qq.com/s/BwR_k1g_zV1gzoLNY6Pd5g",
+        "note": "The author’s archive preserves the account line and body-text excerpt. The underlying Communications Biology paper appeared on 29 March 2025. The WeChat publication date is unverified."
+      }
+    ]
+  },
+  {
+    "id": 31,
     "title": "Archaea on BBC Radio 4",
     "items": [
       {
@@ -367,38 +519,52 @@
         "citation": "University of Vienna (2026). BBC: In Our Time: Archaea. Media record in u:cris.",
         "url": "https://ucrisportal.univie.ac.at/de/clippings/bbc-in-our-time-archaea/",
         "note": "Lists Christa Schleper, Thorsten Allers and Buzz Baum; programme duration 53 minutes."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "title": "A Chinese preview and listeners’ recap",
+    "items": [
+      {
+        "url": "https://www.bbc.co.uk/programmes/m002sg10",
+        "citation": "BBC Radio 4. In Our Time: Archaea. Programme record and broadcasts."
+      },
+      {
+        "url": "https://mp.weixin.qq.com/s/Ct8sdYiDDrneFCwy-j1QLA",
+        "citation": "AI古菌 [AI Archaea] (15 March 2026). 【直播预告·海外限定】BBC深度科普Archaea（古菌）. WeChat.",
+        "note": "Chinese preview of the scheduled rebroadcast."
       },
       {
         "citation": "AI古菌 [AI Archaea] (2026). Chinese announcement and discussion of BBC’s Archaea programme. WeChat.",
         "url": "https://mp.weixin.qq.com/s/Ct8sdYiDDrneFCwy-j1QLA",
         "note": "Chinese-language introduction to the radio programme."
+      },
+      {
+        "url": "https://mp.weixin.qq.com/s/u2_IkMA8aM7HNg-omjextg",
+        "citation": "AI古菌 [AI Archaea] (16 March 2026). 【直播回顾】BBC播客深度科普Archaea（古菌）. WeChat.",
+        "note": "The saved article acknowledges listening notes supplied by an overseas reader."
       }
     ]
   },
   {
-    "id": 16,
-    "title": "Research communities and shared practical knowledge",
+    "id": 33,
+    "title": "Two job notices and their readers",
+    "items": [
+      {
+        "url": "",
+        "citation": "AI Archaea. WeChat publisher dashboard, 6 November 2026, author’s archived snapshot.",
+        "note": "Cornell faculty opening: 363 reads. Institut Pasteur doctoral opportunity: 285 reads. These are individual post counters at the observation time. The posts had been online for different lengths of time."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Where researchers continue the conversation",
     "items": [
       {
         "citation": "Society for Archaeal Biology / ARCHAEA.bio. About and Our Mission. Accessed 27 November 2026.",
         "url": "https://www.archaea.bio/about"
-      },
-      {
-        "citation": "Archaea Power Hour. Mission and activities. ARCHAEA.bio. Accessed 27 November 2026.",
-        "url": "https://www.archaea.bio/archaea-power-hour"
-      },
-      {
-        "citation": "Ithurbide, Solenne; Buan, Nicole; Schulze, Stefan (29 March 2025). Advancing archaeal research through FAIR resource and data sharing, and inclusive community building. Communications Biology 8:519. DOI: 10.1038/s42003-025-07962-8.",
-        "url": "https://doi.org/10.1038/s42003-025-07962-8"
-      },
-      {
-        "citation": "Ithurbide, Solenne; Buan, Nicole; Schulze, Stefan (2025). Advancing archaeal research through FAIR resource and data sharing, and inclusive community building. Open full text.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11954925/"
-      },
-      {
-        "citation": "Dyall-Smith, Mike, compiler and editor (March 2009). The Halohandbook: Protocols for haloarchaeal genetics. Version 7.2, pp. 1–2. Hosted by ARCHAEA.bio.",
-        "url": "https://www.archaea.bio/sites/site_sab1_001/files/2024-04/halohandbook_2009_v7.3mds.pdf",
-        "note": "The cover prints Version 7.2; the hosted filename contains v7.3. The title page and contributor page identify the edition used here."
       },
       {
         "citation": "Society for Archaeal Biology / ARCHAEA.bio. Protocol library, filtered by method.",
@@ -406,67 +572,13 @@
         "note": "Includes the Halohandbook, Allers laboratory “Magic Book” methods, media preparation and cell-imaging protocols."
       },
       {
+        "citation": "Archaea Power Hour. Mission and activities. ARCHAEA.bio. Accessed 27 November 2026.",
+        "url": "https://www.archaea.bio/archaea-power-hour"
+      },
+      {
         "citation": "Archaea Power Hour (2026). October–December seminar call: Archaea Power Hour — upcoming three dates.",
         "url": "https://www.archaea.bio/events/archaea-power-hour-upcoming-three-dates",
         "note": "Describes short talks, questions, a networking session, recordings and invitations to present work in progress."
-      }
-    ]
-  },
-  {
-    "id": 17,
-    "title": "ArchaeaCast, a public podcast",
-    "items": [
-      {
-        "citation": "Chatterjee, Priyanka; Hines, Connor; Phillips, Alex; Rados, Theopi. ArchaeaCast. Official programme directory.",
-        "url": "https://rss.com/podcasts/archaeacast/"
-      },
-      {
-        "citation": "ArchaeaCast. Official RSS feed, listing the presenters, episode dates, original cover image and copyright.",
-        "url": "https://media.rss.com/archaeacast/feed.xml"
-      },
-      {
-        "citation": "ArchaeaCast (22 October 2024). Archaea: What even are they? Series trailer.",
-        "url": "https://rss.com/podcasts/archaeacast/1714835/"
-      },
-      {
-        "citation": "ArchaeaCast (30 October 2024). History of Archaea: Our nice ancient neighbors (\"Grandpa, is that you?\"). Season 1, episode 1.",
-        "url": "https://rss.com/podcasts/archaeacast/1728369/"
-      },
-      {
-        "citation": "Ithurbide, Solenne; Buan, Nicole; Schulze, Stefan (2025). Advancing archaeal research through FAIR resource and data sharing, and inclusive community building. Communications Biology 8:519.",
-        "url": "https://doi.org/10.1038/s42003-025-07962-8",
-        "note": "The section on outreach and education describes the ArchaeaCast team as a subgroup of Archaea Power Hour."
-      }
-    ]
-  },
-  {
-    "id": 18,
-    "title": "BBC Radio 4 on AI Archaea",
-    "items": [
-      {
-        "url": "https://mp.weixin.qq.com/s/Ct8sdYiDDrneFCwy-j1QLA",
-        "citation": "AI古菌 [AI Archaea] (15 March 2026). 【直播预告·海外限定】BBC深度科普Archaea（古菌）. WeChat.",
-        "note": "Chinese preview of the scheduled rebroadcast."
-      },
-      {
-        "url": "https://mp.weixin.qq.com/s/u2_IkMA8aM7HNg-omjextg",
-        "citation": "AI古菌 [AI Archaea] (16 March 2026). 【直播回顾】BBC播客深度科普Archaea（古菌）. WeChat.",
-        "note": "The saved article acknowledges listening notes supplied by an overseas reader."
-      },
-      {
-        "url": "https://www.bbc.co.uk/programmes/m002sg10",
-        "citation": "BBC Radio 4. In Our Time: Archaea. Programme record and broadcasts."
-      }
-    ]
-  },
-  {
-    "id": 19,
-    "title": "Reading counts on two job notices",
-    "items": [
-      {
-        "url": "",
-        "citation": "AI Archaea. WeChat publisher dashboard, 6 November 2026, author’s archived snapshot.",
-        "note": "Cornell faculty opening: 363 reads. Institut Pasteur doctoral opportunity: 285 reads. These are individual post counters at the observation time. The posts had been online for different lengths of time."
       }
     ]
   }
