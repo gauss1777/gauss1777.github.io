@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AI古菌中文科普：古菌研究地图、文献情报、AI科研工作流与开放项目。">
+  <meta name="description" content="AI古菌中文科普：古菌研究、发现史、科学传播与开放项目。阅读古菌进入公众视野的故事。">
   <title>AI古菌中文科普 · AI Archaea</title>
   <link rel="icon" href="assets/archaea-mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/site-v5.css">
 </head>
 <body class="zh">
+  <a class="skip-link" href="#main">跳至正文</a>
   <header class="masthead">
     <div class="shell">
       <a class="brand" href="index.html" aria-label="AI Archaea 首页">
@@ -18,33 +19,43 @@
       <nav aria-label="主导航">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
-        <a class="current" href="science-zh.html">中文科普</a>
+        <a href="archaea-public-eye/#poster">Poster</a>
+        <a href="archaea-public-eye/#sources">Sources</a>
+        <a class="current" aria-current="page" href="science-zh.html">中文</a>
         <a href="https://github.com/gauss1777">GitHub</a>
       </nav>
     </div>
   </header>
 
-  <main class="wrap page">
+  <main class="wrap page" id="main">
     <a class="back-link" href="index.html">← 返回英文首页</a>
 
     <header class="profile-header">
       <p class="eyebrow">ARCHAEA · 中文科学传播</p>
       <h1>AI古菌中文科普</h1>
-      <p class="lead">以研究问题为入口，把古菌生物学、文献证据与可复现的 AI 科研工作流连接起来。</p>
+      <p class="lead">从一篇论文、一段发现史或一个孩子的问题出发，认识古菌，也认识探索古菌的人。</p>
       <ul class="positions">
-        <li>梳理古菌演化、生态与代谢的研究地图</li>
-        <li>追踪新文献、关键证据与持续变化的分类体系</li>
-        <li>展示“AI 辅助、人类核验”的透明科研实践</li>
+        <li>关注古菌的演化、生态与代谢</li>
+        <li>追踪新发现，重读科学史中的关键时刻</li>
+        <li>整理文献、图像与适合继续阅读的资料</li>
       </ul>
     </header>
 
     <nav class="cv-nav" aria-label="页面栏目">
+      <a href="#public-eye">古菌与公众</a>
       <a href="#map">研究地图</a>
       <a href="#literature">文献情报</a>
       <a href="#workflow">AI 工作流</a>
       <a href="#projects">项目与资料</a>
       <a href="#contact">协作联系</a>
     </nav>
+
+    <section class="section" id="public-eye">
+      <h2>古菌进入公众视野：故事仍在继续</h2>
+      <p>1977 年，报纸向读者介绍一个新认识的生命分支；2024 年，深圳小学生用皮影戏讲述海洋与古菌的故事。科学发现改变了我们对生命的理解，不同的人也在寻找讲述它的方法。</p>
+      <p>新版海报的延伸阅读页收录了历史报道、原始图像、科学家回忆与中文传播材料，沿着时间线走近这些具体的人与事。</p>
+      <div class="text-links"><a class="button button-primary" href="archaea-public-eye/">阅读专题 →</a><a class="button" href="archaea-public-eye/#poster">查看海报</a><a class="button" href="archaea-public-eye/#sources">资料与出处</a></div>
+    </section>
 
     <section class="section" id="map">
       <h2>研究地图</h2>
@@ -70,11 +81,11 @@
 
     <section class="section" id="literature">
       <h2>文献情报</h2>
-      <p>文献整理不只是生成摘要，更重要的是保留“结论从哪里来”。AI古菌关注论文标识符、原始来源、检索日期、证据层级、争议点和后续更新，让每条信息都可以返回证据现场。</p>
+      <p>阅读一篇论文时，我关注它提出了什么问题、用了什么方法，以及结果改变了哪些认识。相关论文、数据与后续讨论会放在一起，便于继续追踪。</p>
       <details>
         <summary>我们如何处理一篇论文</summary>
         <div class="details-body">
-          <p>先界定研究问题，再记录论文与数据来源；区分作者结论、数据支持和我们的解释；最后把可复用的信息转化为主题索引、证据表或可复现脚本。</p>
+          <p>先读清楚问题与方法，再核对主要结果和局限。阅读笔记保留原文链接，相关工作整理为主题索引；有需要时附上数据或分析脚本。</p>
         </div>
       </details>
     </section>
@@ -84,19 +95,19 @@
       <div class="cv-list">
         <div class="row">
           <div class="dt">问题</div>
-          <div class="dd"><strong>先问清楚，再选工具。</strong> 从具体生物学问题或信息瓶颈出发，避免为了使用 AI 而制造流程。</div>
+          <div class="dd"><strong>从具体问题开始。</strong> 围绕研究和阅读中的实际需要选择工具。</div>
         </div>
         <div class="row">
           <div class="dt">证据</div>
-          <div class="dd"><strong>可追溯优先。</strong> 保存文献、数据库、版本、日期、参数和不确定性，不把流畅表达等同于可靠结论。</div>
+          <div class="dd"><strong>回到原始材料。</strong> 保留论文、数据来源，以及理解结论所需的背景。</div>
         </div>
         <div class="row">
           <div class="dt">复现</div>
-          <div class="dd"><strong>让步骤可检查。</strong> 尽量使用脚本、结构化数据和明确参数，保留关键中间结果。</div>
+          <div class="dd"><strong>记录分析步骤。</strong> 保存脚本和参数，让自己和他人能够重新运行。</div>
         </div>
         <div class="row">
           <div class="dt">核验</div>
-          <div class="dd"><strong>AI 辅助，人类负责。</strong> 模型用于加速检索、整理和探索，领域判断与最终结论仍由人完成。</div>
+          <div class="dd"><strong>认真检查结果。</strong> AI 可以协助检索、编程与起草；发表的内容由我负责。</div>
         </div>
       </div>
     </section>
@@ -111,14 +122,14 @@
 
     <section class="section" id="contact">
       <h2>协作与联系</h2>
-      <p>欢迎在公开的 GitHub Issue 中推荐已发表的资料，或提出一般性建议。</p>
+      <p>有关古菌研究和中文科学传播，欢迎在公开的 GitHub Issue 中推荐已发表的资料，或提出一般性建议。</p>
       <p><a class="arrow-link" href="https://github.com/gauss1777">通过 GitHub 查看项目与联系 <span aria-hidden="true">→</span></a></p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span>© 2026 AI古菌</span>
+      <span>© 2026 周扬凯 · AI古菌</span>
       <a href="index.html">English Home</a>
     </div>
   </footer>
