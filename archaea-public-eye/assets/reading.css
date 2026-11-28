@@ -22,3 +22,17 @@ html.reading-document{scroll-behavior:auto}
 @media print{.masthead,.reading-nav,.era-nav,.skip-link,.reference-index,.site-footer{display:none}.reading-page{width:100%;display:block;padding:0}.reading-header,.reading-block{border:0;padding:12px 0}.archive-figure,.reference,.credit{break-inside:avoid}.archive-figure img{max-height:250px}.reading-header h1{font-size:25pt}.citation{font-size:9pt}}
 
 .poster-preview{max-width:600px;margin:24px auto 0}.poster-preview img{display:block;border:1px solid var(--line)}.poster-preview figcaption{font-size:.7rem;line-height:1.7;margin-top:12px;color:var(--muted)}
+
+/* Original sources and the people behind them. Images retain their natural ratios. */
+.story-pair{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:30px;align-items:center;margin-block:26px}
+.story-pair .archive-figure{margin:0;min-width:0}
+.story-copy{min-width:0}.story-copy h3{font-size:1.05rem;line-height:1.5}.story-copy p{font-size:.88rem;line-height:1.85;margin-top:14px}
+.time-story{grid-template-columns:minmax(0,300px) minmax(0,1fr)}.time-micrographs img{width:280px;height:auto;max-width:100%}
+.historical-tree img{width:100%;height:auto}.field-photo{max-width:760px;margin-inline:auto}
+.manual-story{grid-template-columns:minmax(0,290px) minmax(0,1fr)}.manual-cover img{width:280px;height:auto;max-width:100%}
+.aph-story{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}.aph-banner img{width:100%;height:auto;border:0}
+.cultivation-story{grid-template-columns:minmax(0,340px) minmax(0,1fr);align-items:start}.reactor-photo img{width:100%;height:auto}
+.broadcast-story{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bbc-artwork img{width:100%;height:auto}
+.illustration-note{margin-top:30px;padding-top:18px;border-top:1px solid var(--line)}.illustration-note summary{font-size:.85rem;line-height:1.7}.illustration-note p{font-size:.78rem;line-height:1.8;margin-top:14px}
+@media(max-width:720px){.story-pair{grid-template-columns:minmax(0,1fr);gap:20px}.story-pair .archive-figure{width:100%}.reactor-photo{max-width:340px;margin-inline:auto!important}.manual-cover{max-width:280px;margin-inline:auto!important}.time-micrographs{max-width:280px;margin-inline:auto!important}.aph-banner{max-width:480px;margin-inline:auto!important}.story-copy h3{font-size:1rem}}
+@media print{.story-pair{break-inside:avoid}.reactor-photo img,.manual-cover img{max-height:250px;width:auto}.illustration-note{break-inside:avoid}}

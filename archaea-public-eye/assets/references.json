@@ -60,6 +60,11 @@
       {
         "citation": "TIME (14 November 1977). Science: The Dawn of Life, continuation.",
         "url": "https://content.time.com/time/subscriber/article/0,33009,912023-2,00.html"
+      },
+      {
+        "citation": "TIME (14 November 1977). The Dawn of Life. Original issue, Vol. 110, No. 20, printed p. 56; TIME Vault image 60.",
+        "url": "https://content.time.com/time/subscriber/vault/1977/11/19771114/60/1550.jpg",
+        "note": "The page is the source of the limited headline and micrograph details shown here."
       }
     ]
   },
@@ -155,6 +160,10 @@
       {
         "citation": "El País / The New York Times (25 August 1996). Genes de un microbio submarino confirman el tercer reino de la vida. El País.",
         "url": "https://elpais.com/diario/1996/08/25/sociedad/840924004_850215.html"
+      },
+      {
+        "citation": "Wade, Nicholas (23 August 1996). Deep Sea Yields a Clue to Life’s Origin. The New York Times.",
+        "url": "https://www.nytimes.com/1996/08/23/us/deep-sea-yields-a-clue-to-life-s-origin.html"
       }
     ]
   },
@@ -193,6 +202,21 @@
       {
         "citation": "University of Vienna / ETH Zürich (21 December 2022). Shedding light on the origin of complex life forms.",
         "url": "https://vcm2015.univie.ac.at/en/media/recent-press-releases/detailansicht-en/artikel/shedding-light-on-the-origin-of-complex-life-forms/"
+      },
+      {
+        "citation": "JAMSTEC (16 January 2020). 【話題の研究 謎解き解説】真核生物誕生の鍵を握る微生物「アーキア」の培養に成功. Interview with Hiroyuki Imachi and Masaru K. Nobu.",
+        "url": "https://www.jamstec.go.jp/j/pr/topics/20200116095817/",
+        "note": "The researchers describe their complementary roles, long cultivation work and the reactor’s annual birthday celebration."
+      },
+      {
+        "citation": "Eme, Laura; Tamarit, Daniel; Caceres, Eva F.; et al. (2023). Inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes. Nature 618:992–999. DOI: 10.1038/s41586-023-06186-2.",
+        "url": "https://doi.org/10.1038/s41586-023-06186-2",
+        "note": "Read with the 2026 Author Correction below."
+      },
+      {
+        "citation": "Eme, Laura; Tamarit, Daniel; Caceres, Eva F.; et al. (11 February 2026). Author Correction: Inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes. Nature 651:E1. DOI: 10.1038/s41586-026-10115-4.",
+        "url": "https://doi.org/10.1038/s41586-026-10115-4",
+        "note": "The corrected analyses use 54 non-redundant markers; support for the nearest branch depends on the analytical treatment."
       }
     ]
   },
@@ -215,6 +239,11 @@
         "citation": "Schweizer Radio und Fernsehen (SRF) (27 February 2017). Pilotprojekt in Zuchwil – Kleine Lebewesen helfen bei der Energiewende.",
         "url": "https://www.srf.ch/news/pilotprojekt-in-zuchwil-kleine-lebewesen-helfen-bei-der-energiewende",
         "note": "Reports a planned biological energy-storage pilot."
+      },
+      {
+        "citation": "Xiangyux. RT8-4.jpg: author’s description and image record. Wikimedia Commons.",
+        "url": "https://commons.wikimedia.org/wiki/File:RT8-4.jpg",
+        "note": "Identifies the image linked by the 2017 SRF article as Sulfolobus infected by STSV1; it is not used here to illustrate methanogenesis."
       }
     ]
   },
@@ -304,8 +333,9 @@
     "title": "Archaea on BBC Radio 4",
     "items": [
       {
-        "citation": "BBC Radio 4 (March 2026). Archaea. In Our Time. Programme ID m002sg10.",
-        "url": "https://www.bbc.co.uk/programmes/m002sg10"
+        "citation": "BBC Radio 4 (12 March 2026). Archaea. In Our Time. Programme ID m002sg10. Host: Misha Glenny; guests: Christa Schleper, Thorsten Allers and Buzz Baum.",
+        "url": "https://www.bbc.co.uk/programmes/m002sg10",
+        "note": "First broadcast 12 March 2026; repeated 15 March. Programme duration: 53 minutes 7 seconds."
       },
       {
         "citation": "University of Vienna (2026). BBC: In Our Time: Archaea. Media record in u:cris.",
@@ -338,6 +368,21 @@
       {
         "citation": "Ithurbide, Solenne; Buan, Nicole; Schulze, Stefan (2025). Advancing archaeal research through FAIR resource and data sharing, and inclusive community building. Open full text.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11954925/"
+      },
+      {
+        "citation": "Dyall-Smith, Mike, compiler and editor (March 2009). The Halohandbook: Protocols for haloarchaeal genetics. Version 7.2, pp. 1–2. Hosted by ARCHAEA.bio.",
+        "url": "https://www.archaea.bio/sites/site_sab1_001/files/2024-04/halohandbook_2009_v7.3mds.pdf",
+        "note": "The cover prints Version 7.2; the hosted filename contains v7.3. The title page and contributor page identify the edition used here."
+      },
+      {
+        "citation": "Society for Archaeal Biology / ARCHAEA.bio. Protocol library, filtered by method.",
+        "url": "https://www.archaea.bio/protocols/filter-protocols-method",
+        "note": "Includes the Halohandbook, Allers laboratory “Magic Book” methods, media preparation and cell-imaging protocols."
+      },
+      {
+        "citation": "Archaea Power Hour (2026). October–December seminar call: Archaea Power Hour — upcoming three dates.",
+        "url": "https://www.archaea.bio/events/archaea-power-hour-upcoming-three-dates",
+        "note": "Describes short talks, questions, a networking session, recordings and invitations to present work in progress."
       }
     ]
   }
