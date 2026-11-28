@@ -1,3 +1,4 @@
+html.reading-document{scroll-behavior:auto}
 .reading-page{padding-block:22px 44px;display:grid;gap:18px}
 .reading-header,.reading-block{border:1px solid var(--line);background:var(--surface);padding:30px 32px;min-width:0}
 .reading-header h1{margin-top:12px}.lead{font-size:1rem;line-height:1.85;margin-top:24px;max-width:830px}
