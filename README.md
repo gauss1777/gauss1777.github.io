@@ -28,7 +28,7 @@ GitHub Pages should be configured as follows:
 - Folder: `/ (root)`
 - Public URL: [https://gauss1777.github.io/](https://gauss1777.github.io/)
 
-Changes pushed to the `master` branch are published automatically by GitHub Pages. Deployment may take a few minutes.
+Changes pushed to the `master` branch are published automatically by GitHub Pages. Deployment may take a few minutes. Use your GitHub-provided `noreply` address for both the author and committer in manual and automated releases.
 
 ### Updating in VS Code on macOS
 
@@ -94,7 +94,7 @@ GitHub Pages 应使用以下配置：
 - 目录：`/ (root)`
 - 公开网址：[https://gauss1777.github.io/](https://gauss1777.github.io/)
 
-推送到 `master` 分支的更改会由 GitHub Pages 自动发布，部署通常需要几分钟。
+推送到 `master` 分支的更改会由 GitHub Pages 自动发布，部署通常需要几分钟。 手动提交和自动发布时，作者与提交者邮箱均使用 GitHub 提供的 `noreply` 地址。
 
 ### 在 macOS 的 VS Code 中更新
 
