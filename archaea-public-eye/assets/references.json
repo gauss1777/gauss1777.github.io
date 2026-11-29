@@ -31,16 +31,25 @@
   },
   {
     "id": 2,
-    "title": "The Ocean and Archaea in Shenzhen",
+    "title": "The Ocean and Archaea and ICGOA 2024",
     "items": [
       {
         "citation": "SUSTech Department of Ocean Science and Engineering; correspondent 颜莎 [Yan Sha] (13 November 2024). 海洋负排放国际大科学计划论坛在南科大举行. SUSTech News.",
         "url": "https://newshub.sustech.edu.cn/html/202411/45859.html",
-        "note": "The forum took place on 8 November 2024. Qianlinshan Primary School pupils performed The Ocean and Archaea, guided by Chuanlun Zhang and their teachers."
+        "note": "Schoolchildren from Qianlinshan Primary School performed The Ocean and Archaea at the ONCE forum on 8 November, guided by Chuanlun Zhang and their teachers."
       },
       {
-        "citation": "SUSTech (2024). Stage detail from the shadow play The Ocean and Archaea.",
-        "url": "https://gauss1777.github.io/archaea-public-eye/assets/shadow-play-2024.png"
+        "citation": "SUSTech (2024). Schoolchildren performing the shadow play The Ocean and Archaea at the ONCE forum. Original photograph.",
+        "url": "https://newshub.sustech.edu.cn/uploads/full/2024/11/111731316026982588.png"
+      },
+      {
+        "citation": "International Conference on Geo-Omics of Archaea (2024). Official conference schedule, 8–10 November 2024, Shenzhen.",
+        "url": "https://icgoa.sustech.edu.cn/en/schedule/"
+      },
+      {
+        "citation": "Wu Xumei and Wang Chen, with Yangkai Zhou (11 November 2024). 国际大科学计划聚焦海洋负排放 多国科学家在深探索古菌研究前沿. Shenzhen Special Zone Daily, via Shenzhen News.",
+        "url": "https://www.sznews.com/news/content/mb/2024-11/11/content_31326915.htm",
+        "note": "The report dates the ONCE forum to 8 November and the opening of the archaeal conference to 9 November."
       }
     ]
   },
@@ -392,8 +401,17 @@
   },
   {
     "id": 12,
-    "title": "AI Archaea, the Science Press book and reader questions",
+    "title": "The Science Press book, AI Archaea and reader questions",
     "items": [
+      {
+        "citation": "Zhang, Chuanlun; Guo, Jing; Cheng, Siyu; et al. (2023). 古菌——生命的奥秘. Science Press. ISBN 978-7-03-075915-3.",
+        "url": "https://www.ecsponline.com/goods.php?id=222301",
+        "note": "A Chinese-language introduction to archaea for general readers. First published in 2023. Cover, Science Press."
+      },
+      {
+        "citation": "Science Press. 古菌——生命的奥秘. Publisher’s front-cover image, ISBN 978-7-03-075915-3.",
+        "url": "https://www.ecsponline.com/book_2019/2023/f300/9787030759153-001001-fcv_pm300.jpg"
+      },
       {
         "citation": "Yangkai Zhou. Author’s account of AI Archaea (AI古菌), founded in 2019.",
         "url": "",
@@ -403,15 +421,6 @@
         "citation": "AI古菌 [AI Archaea] (6 December 2022). Feature introducing “The cell biology of archaea”. WeChat.",
         "url": "https://mp.weixin.qq.com/s/rJSHW7X8ZucSUBLtePj4xg",
         "note": "An introduction to the Nature Microbiology review, DOI 10.1038/s41564-022-01215-8."
-      },
-      {
-        "citation": "Zhang, Chuanlun; Guo, Jing; Cheng, Siyu; et al. (2023). 古菌——生命的奥秘. Science Press. ISBN 978-7-03-075915-3.",
-        "url": "https://www.ecsponline.com/goods.php?id=222301",
-        "note": "A Chinese-language introduction to archaea for general readers. First published in 2023. Cover, Science Press."
-      },
-      {
-        "citation": "Science Press. 古菌——生命的奥秘. Publisher’s front-cover image, ISBN 978-7-03-075915-3.",
-        "url": "https://www.ecsponline.com/book_2019/2023/f300/9787030759153-001001-fcv_pm300.jpg"
       },
       {
         "citation": "AI古菌 [AI Archaea] (2024). Science-book feature and questions for readers. WeChat.",
@@ -427,21 +436,28 @@
   },
   {
     "id": 13,
-    "title": "FAIR, its Chinese coverage and practical research communities",
+    "title": "Scientists encounter a field as readers",
     "items": [
       {
-        "citation": "Ithurbide, Solenne; Buan, Nicole; Schulze, Stefan (29 March 2025). Advancing archaeal research through FAIR resource and data sharing, and inclusive community building. Communications Biology 8:519. DOI: 10.1038/s42003-025-07962-8.",
-        "url": "https://doi.org/10.1038/s42003-025-07962-8"
+        "citation": "Gutell, Robin R. (April 2013). You tell Carl that some of my best friends are Eukaryotes: Carl R. Woese (1928–2012). RNA 19(4):vii–xi. PMID: 30157602.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3677269/",
+        "note": "Gutell recalls Harry Noller displaying the 1977 New York Times story on his laboratory door."
       },
       {
-        "citation": "Ithurbide, Solenne; Buan, Nicole; Schulze, Stefan (2025). Advancing archaeal research through FAIR resource and data sharing, and inclusive community building. Open full text.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11954925/"
+        "citation": "Forterre, Patrick (2022). Carl Woese: Still ahead of our time. mLife 1(4):359–367. DOI: 10.1002/mlf2.12049.",
+        "url": "https://doi.org/10.1002/mlf2.12049",
+        "note": "Forterre describes reading Woese’s 1981 Scientific American article and moving from bacterial to archaeal DNA replication."
       },
       {
-        "citation": "AI古菌 [AI Archaea]. Chinese introduction to “Advancing archaeal research through FAIR resource and data sharing, and inclusive community building”. WeChat.",
-        "url": "https://mp.weixin.qq.com/s/BwR_k1g_zV1gzoLNY6Pd5g",
-        "note": "The author’s archive preserves the account line and body-text excerpt. The underlying Communications Biology paper appeared on 29 March 2025. The WeChat publication date is unverified."
-      },
+        "citation": "Forterre, Patrick (2022). Carl Woese: Still ahead of our time. Open full text.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10989812/"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "FAIR, its Chinese coverage and practical research communities",
+    "items": [
       {
         "citation": "Dyall-Smith, Mike, compiler and editor (March 2009). The Halohandbook: Protocols for haloarchaeal genetics. Version 7.2, pp. 1–2. Hosted by ARCHAEA.bio.",
         "url": "https://www.archaea.bio/sites/site_sab1_001/files/2024-04/halohandbook_2009_v7.3mds.pdf",
@@ -464,78 +480,35 @@
         "citation": "Archaea Power Hour (2026). October–December seminar call: Archaea Power Hour — upcoming three dates.",
         "url": "https://www.archaea.bio/events/archaea-power-hour-upcoming-three-dates",
         "note": "Describes short talks, questions, a networking session, recordings and invitations to present work in progress."
-      }
-    ]
-  },
-  {
-    "id": 14,
-    "title": "BBC radio in Chinese on WeChat",
-    "items": [
-      {
-        "url": "https://www.bbc.co.uk/programmes/m002sg10",
-        "citation": "BBC Radio 4. In Our Time: Archaea. Programme record and broadcasts."
       },
       {
-        "url": "https://mp.weixin.qq.com/s/Ct8sdYiDDrneFCwy-j1QLA",
-        "citation": "AI古菌 [AI Archaea] (15 March 2026). 【直播预告·海外限定】BBC深度科普Archaea（古菌）. WeChat.",
-        "note": "Chinese preview of the scheduled rebroadcast."
+        "citation": "Ithurbide, Solenne; Buan, Nicole; Schulze, Stefan (29 March 2025). Advancing archaeal research through FAIR resource and data sharing, and inclusive community building. Communications Biology 8:519. DOI: 10.1038/s42003-025-07962-8.",
+        "url": "https://doi.org/10.1038/s42003-025-07962-8"
       },
       {
-        "citation": "AI古菌 [AI Archaea] (2026). Chinese announcement and discussion of BBC’s Archaea programme. WeChat.",
-        "url": "https://mp.weixin.qq.com/s/Ct8sdYiDDrneFCwy-j1QLA",
-        "note": "Chinese-language introduction to the radio programme."
+        "citation": "Ithurbide, Solenne; Buan, Nicole; Schulze, Stefan (2025). Advancing archaeal research through FAIR resource and data sharing, and inclusive community building. Open full text.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11954925/"
       },
       {
-        "url": "https://mp.weixin.qq.com/s/u2_IkMA8aM7HNg-omjextg",
-        "citation": "AI古菌 [AI Archaea] (16 March 2026). 【直播回顾】BBC播客深度科普Archaea（古菌）. WeChat.",
-        "note": "The saved article acknowledges listening notes supplied by an overseas reader."
+        "citation": "AI古菌 [AI Archaea]. Chinese introduction to “Advancing archaeal research through FAIR resource and data sharing, and inclusive community building”. WeChat.",
+        "url": "https://mp.weixin.qq.com/s/BwR_k1g_zV1gzoLNY6Pd5g",
+        "note": "The author’s archive preserves the account line and body-text excerpt. The underlying Communications Biology paper appeared on 29 March 2025. The WeChat publication date is unverified."
       }
     ]
   },
   {
     "id": 15,
-    "title": "Scientists encounter a field as readers",
+    "title": "AI Archaea’s editorial coverage and cumulative article reads",
     "items": [
       {
-        "citation": "Gutell, Robin R. (April 2013). You tell Carl that some of my best friends are Eukaryotes: Carl R. Woese (1928–2012). RNA 19(4):vii–xi. PMID: 30157602.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3677269/",
-        "note": "Gutell recalls Harry Noller displaying the 1977 New York Times story on his laboratory door."
-      },
-      {
-        "citation": "Forterre, Patrick (2022). Carl Woese: Still ahead of our time. mLife 1(4):359–367. DOI: 10.1002/mlf2.12049.",
-        "url": "https://doi.org/10.1002/mlf2.12049",
-        "note": "Forterre describes reading Woese’s 1981 Scientific American article and moving from bacterial to archaeal DNA replication."
-      },
-      {
-        "citation": "Forterre, Patrick (2022). Carl Woese: Still ahead of our time. Open full text.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10989812/"
+        "citation": "Yangkai Zhou (November 2026). AI Archaea editorial records and cumulative WeChat article reads. Author’s report for ICGOA 2026.",
+        "url": "",
+        "note": "The editor reports at least 100,000 cumulative article reads. This is a count of article reads across the account, not a count of individual readers."
       }
     ]
   },
   {
     "id": 16,
-    "title": "Reporting on Edward DeLong’s lecture",
-    "items": [
-      {
-        "citation": "周扬凯 [Zhou, Yangkai] (17 December 2020). 美国科学院院士DeLong南科大讲堂讲述海洋浮游古菌研究. Southern University of Science and Technology (SUSTech) News. Photographs: 何炜 [He Wei].",
-        "url": "https://newshub.sustech.edu.cn/html/202012/39482.html",
-        "note": "Reports the online lecture of 12 December 2020, the 269th SUSTech Lecture."
-      }
-    ]
-  },
-  {
-    "id": 17,
-    "title": "Read counts for two job notices",
-    "items": [
-      {
-        "url": "",
-        "citation": "AI Archaea. WeChat publisher dashboard, 6 November 2026, author’s archived snapshot.",
-        "note": "Cornell faculty opening: 363 reads. Institut Pasteur doctoral opportunity: 285 reads. These are individual post counters at the observation time. The posts had been online for different lengths of time."
-      }
-    ]
-  },
-  {
-    "id": 18,
     "title": "ArchaeaCast",
     "items": [
       {
@@ -562,7 +535,18 @@
     ]
   },
   {
-    "id": 19,
+    "id": 17,
+    "title": "Reporting on Edward DeLong’s lecture",
+    "items": [
+      {
+        "citation": "周扬凯 [Zhou, Yangkai] (17 December 2020). 美国科学院院士DeLong南科大讲堂讲述海洋浮游古菌研究. Southern University of Science and Technology (SUSTech) News. Photographs: 何炜 [He Wei].",
+        "url": "https://newshub.sustech.edu.cn/html/202012/39482.html",
+        "note": "Reports the online lecture of 12 December 2020, the 269th SUSTech Lecture."
+      }
+    ]
+  },
+  {
+    "id": 18,
     "title": "Archaea on BBC Radio 4",
     "items": [
       {
@@ -574,6 +558,26 @@
         "citation": "University of Vienna (2026). BBC: In Our Time: Archaea. Media record in u:cris.",
         "url": "https://ucrisportal.univie.ac.at/de/clippings/bbc-in-our-time-archaea/",
         "note": "Lists Christa Schleper, Thorsten Allers and Buzz Baum; programme duration 53 minutes."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "BBC radio in Chinese on WeChat",
+    "items": [
+      {
+        "url": "https://www.bbc.co.uk/programmes/m002sg10",
+        "citation": "BBC Radio 4. In Our Time: Archaea. Programme record and broadcasts."
+      },
+      {
+        "url": "https://mp.weixin.qq.com/s/Ct8sdYiDDrneFCwy-j1QLA",
+        "citation": "AI古菌 [AI Archaea] (15 March 2026). 【直播预告·海外限定】BBC深度科普Archaea（古菌）. WeChat.",
+        "note": "Chinese preview of the scheduled rebroadcast."
+      },
+      {
+        "url": "https://mp.weixin.qq.com/s/u2_IkMA8aM7HNg-omjextg",
+        "citation": "AI古菌 [AI Archaea] (16 March 2026). 【直播回顾】BBC播客深度科普Archaea（古菌）. WeChat.",
+        "note": "The saved article acknowledges listening notes supplied by an overseas reader."
       }
     ]
   }
