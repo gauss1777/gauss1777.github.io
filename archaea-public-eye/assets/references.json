@@ -281,6 +281,11 @@
         "citation": "University of Washington, Civil & Environmental Engineering (17 June 2019). Professor David Stahl retires.",
         "url": "https://www.ce.washington.edu/news/article/2019-06-17/professor-david-stahl-retires",
         "note": "The retrospective dates the aquarium commemoration to December 2018."
+      },
+      {
+        "citation": "Könneke et al. (2005). Original article, pp. 543–546. Full text archived at the University of Hawaiʻi.",
+        "url": "https://ftp.soest.hawaii.edu/dkarl/misc/Oxford/article%20PDFs/II%20-%20Cells,%20populations,%20genomes/2005Nature437-543-546-Konneke.pdf",
+        "note": "Page 543 identifies the marine aquarium gravel and reports growth by oxidation of ammonia to nitrite."
       }
     ]
   },
@@ -339,6 +344,15 @@
         "citation": "Eme, Laura; Tamarit, Daniel; Caceres, Eva F.; et al. (11 February 2026). Author Correction: Inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes. Nature 651:E1. DOI: 10.1038/s41586-026-10115-4.",
         "url": "https://doi.org/10.1038/s41586-026-10115-4",
         "note": "The corrected analyses use 54 non-redundant markers; support for the nearest branch depends on the analytical treatment."
+      },
+      {
+        "citation": "Rodrigues-Oliveira, Thiago / University of Vienna (21 December 2022). Scanning electron micrograph of a Lokiarchaeum ossiferum cell showing the long and complex cell protrusions. EurekAlert! image record.",
+        "url": "https://www.eurekalert.org/multimedia/969181",
+        "note": "The University of Vienna press image used on the poster has a 1 µm scale bar. The journal article depicts another field in Figure 4a."
+      },
+      {
+        "citation": "University of Vienna (21 December 2022). Shedding light on the origin of complex life forms. University press release distributed by EurekAlert!.",
+        "url": "https://www.eurekalert.org/news-releases/975017"
       }
     ]
   },
@@ -504,6 +518,11 @@
         "citation": "Yangkai Zhou (November 2026). AI Archaea editorial records and cumulative WeChat article reads. Author’s report for ICGOA 2026.",
         "url": "",
         "note": "The editor reports at least 100,000 cumulative article reads. This is a count of article reads across the account, not a count of individual readers."
+      },
+      {
+        "citation": "Yangkai Zhou (30 November 2026). Author’s archive count, reported on the ICGOA 2026 poster, version 13.",
+        "url": "",
+        "note": "The archive contains 8,911 entries. Its web edition is in development."
       }
     ]
   },
