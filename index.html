@@ -9,6 +9,8 @@
   <link rel="canonical" href="https://gauss1777.github.io/">
   <link rel="icon" href="assets/ai-archaea-logo.jpg" type="image/jpeg">
   <link rel="stylesheet" href="assets/site-v5.css?v=20261129-brand">
+  <link rel="stylesheet" href="visitor-map/widget.css">
+  <script type="module" src="visitor-map/widget.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -106,6 +108,34 @@
         </div>
         <a class="wechat-code" href="http://weixin.qq.com/r/mp/WDuMlEbE2hulrQL3925K" aria-label="打开 AI古菌 微信公众号入口"><img class="wechat-qr" src="assets/ai-archaea-wechat-qr.jpg" width="258" height="258" alt="AI古菌微信公众号二维码，请长按识别或用微信扫一扫"></a>
       </aside>
+    </section>
+    <section class="visitor-map" id="reader-map" data-counter-page="home" aria-labelledby="reader-map-heading">
+      <header class="visitor-map-header">
+        <h2 id="reader-map-heading">Reader map</h2>
+        <p data-period>Page views on this homepage</p>
+      </header>
+      <div class="visitor-map-body">
+        <figure class="visitor-geography" hidden>
+          <svg role="img" aria-label="World map"></svg>
+          <figcaption hidden><span class="map-key map-key-active"></span>Views recorded <span class="map-key"></span>No recorded views</figcaption>
+        </figure>
+        <div class="visitor-numbers">
+          <dl hidden>
+            <div><dt>Page views</dt><dd data-views>—</dd></div>
+            <div><dt>Countries and regions</dt><dd data-regions>—</dd></div>
+          </dl>
+          <p class="visitor-status" role="status" aria-live="polite"></p>
+          <button class="visitor-retry" type="button" hidden>Reload statistics</button>
+          <details class="visitor-breakdown" hidden>
+            <summary>Views by country or region</summary>
+            <div class="visitor-table-wrap" tabindex="0" role="region" aria-label="Country and region counts">
+              <table><thead><tr><th scope="col">Country or region</th><th scope="col">Views</th></tr></thead><tbody></tbody></table>
+            </div>
+          </details>
+          <noscript><p>Enable JavaScript to see the map and view counts.</p></noscript>
+        </div>
+      </div>
+      <p class="visitor-map-note">Reloads count as views. Locations are estimated from network connections. <a href="https://github.com/gauss1777/gauss1777.github.io/tree/master/visitor-map">Open-source code</a></p>
     </section>
     <footer class="site-footer">
       <p>© 2026 Yangkai Zhou · AI Archaea</p>
